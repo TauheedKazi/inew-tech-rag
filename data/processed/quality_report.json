@@ -1,0 +1,22 @@
+{
+  "raw_articles": 609,
+  "after_url_dedup": 609,
+  "removed_non_english_count": 1,
+  "removed_non_english": [
+    {
+      "article_id": "art_0084",
+      "title": "La desigualdad del estrés por calor",
+      "source": "Eos: Earth And Space Science News",
+      "url": "https://eos.org/articles/the-inequality-of-heat-stress-spanish"
+    }
+  ],
+  "removed_short_count": 0,
+  "removed_short": [],
+  "removed_near_dup_count": 0,
+  "removed_near_dup": [],
+  "final_articles_kept": 608,
+  "fixed_chunk_count": 6474,
+  "fixed_avg_chars": 1152.1,
+  "paragraph_chunk_count": 5390,
+  "paragraph_avg_chars": 1164.8
+}
