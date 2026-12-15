@@ -20,6 +20,6 @@ inew_tech-rag/
 ├── data/
 │   ├── processed/              # chunks_paragraph.json, chunks_fixed.json, quality_report.json, KG cache
 │   └── eval/                   # eval_summary.json, eval_per_query.csv, failure_candidates.json, audit CSVs
-├── REPORT.md                   # 3–5 page results report (architecture, ablations, error analysis, ops)
+├── Retrieval Accuracy at Scale Evaluation Report  # 3–5 page results report (architecture, ablations, error analysis, ops)
 ├── requirements.txt            # Pinned/project Python dependencies
 └── README.md
