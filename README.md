@@ -1,5 +1,7 @@
 # `inew_tech-rag` — Retrieval Accuracy at Scale: Filtering, Hybrid Search & GraphRAG
 
+live app link - https://inew-tech-rag.streamlit.app/
+
 An end-to-end retrieval, GraphRAG, grounded generation/abstention, and evaluation harness built on the **MultiHop-RAG** news corpus for the iNew Tech Applied LLM / Search & RAG take-home assignment.
 
 ---
